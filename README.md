@@ -9,7 +9,7 @@ Python and R for exploratory data analysis and hypothesis testing.
 
 I am currently working on my MS in Data Science at Northwestern University, to enhance my skills in Machine Learning and Artificial Intelligence.
 
-I did a very cool project where I embedded Amaxon Review data for similarity meaning using OpenAI's API and the Milvus database. 
+I did a very cool project where I embedded Amazon Review data for similarity meaning using OpenAI's API and the Milvus database. 
 Check it out here! : [Semantic-Hybrid Search](https://github.com/andreamendoza333/SemanticHybrid-Search-with-OpenAI-Milvus-and-Jupyter-Notebook)
 
 
